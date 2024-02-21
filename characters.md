@@ -7,7 +7,6 @@
 ## he is always there and looks like your father
 # random pixel:
 ### ![image](https://github.com/Confuddled/Button-Clicking-Simulator/assets/148796116/d961443f-663b-4fd7-b292-45bcbc6c9ce2)
-## he can see more through the screen
+## she can see more through the screen
 # your father:
 ### error image could not load
-## who
